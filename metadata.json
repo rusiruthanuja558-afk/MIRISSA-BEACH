@@ -1,0 +1,6 @@
+{
+  "name": "MIRISSA BEACH",
+  "description": "The Pearl of Sri Lanka's South Coast — A bilingual English and Sinhala luxury tourism guide to Mirissa Beach, Coconut Tree Hill, Parrot Rock, Secret Beach, and whale watching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
